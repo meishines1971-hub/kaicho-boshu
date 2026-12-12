@@ -256,5 +256,15 @@ a{color:#0b57d0}
 <li>来年度の会長が決まらない場合、今年度の役員は、来年度の PTA の運営などを学校にお任せします。</li>
 <li>問い合わせ先　PTA のメールアドレス<br><a href="mailto:meishin.es.1971@gmail.com">meishin.es.1971@gmail.com</a></li>
 </ul>
+<script>
+(function(){
+  var id = "";
+  try { id = localStorage.getItem("v") || ""; if (!id) { id = Math.random().toString(36).slice(2, 10); localStorage.setItem("v", id); } } catch (e) {}
+  try {
+    fetch("https://docs.google.com/forms/d/e/1FAIpQLSe2zqPVtyBLb486X9fqV5GognUazPx1Mb1K3WBo0eM09m061g/formResponse",
+      { method: "POST", mode: "no-cors", body: new URLSearchParams({ "entry.426069278": id || "none" }) });
+  } catch (e) {}
+})();
+</script>
 <p class="up"><a href="#toc">目次へ</a></p>
 </body></html>
